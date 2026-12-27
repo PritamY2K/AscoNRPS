@@ -15,7 +15,7 @@ in Ascomycota.
 - 15,571 nonredundant A-domain sequences
 - 13,048 putative A-PCP units
 
-These populations describe the validated internal reference database.
+These populations describe the validated AscoNRPS v1.0 dataset.
 
 ## Research sections
 
@@ -69,8 +69,47 @@ biosynthetic modules.
 
 ## Data availability
 
-Public scientific data availability and persistent DOI
-will be updated following release clearance.
+AscoNRPS v1.0 scientific data are publicly archived on Zenodo.
+
+**Dataset DOI:** https://doi.org/10.5281/zenodo.25678462
+
+**Dataset repository:** https://zenodo.org/records/25678462
+
+The release contains three SQLite databases, scientific data
+dictionaries, release documentation, attribution information
+and a SHA-256 checksum manifest.
+
+All ten published files were independently downloaded and
+verified against the validated local release.
+
+### Download and prepare the databases
+
+1. Download the ten release files from the Zenodo record.
+2. Create a `data` directory in the application repository.
+3. Place all downloaded release files in that directory.
+4. Verify their integrity before running the application:
+
+       cd data
+       sha256sum --strict -c SHA256SUMS.txt
+       cd ..
+
+5. Alternatively, configure the database locations through
+   the three documented environment variables.
+
+Scientific data files should not be committed to this
+software repository.
+
+### Dataset citation
+
+Chattopadhyay, P. (2026). AscoNRPS v1.0: An Integrated
+Phylogenomic Database of Nonribosomal Peptide Synthetases
+in Ascomycota (Version 1.0) [Data set]. Zenodo.
+
+https://doi.org/10.5281/zenodo.25678462
+
+When using both the application and its scientific data,
+cite the software and dataset separately.
+
 
 ## License
 

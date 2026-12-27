@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite AscoNRPS."
+message: "Please cite this software and its associated scientific dataset separately."
 title: "AscoNRPS"
 type: software
 version: "1.0"
@@ -7,3 +7,14 @@ authors:
   - family-names: Chattopadhyay
     given-names: Pritam
 license: MIT
+repository-code: "https://github.com/PritamY2K/AscoNRPS"
+references:
+  - type: data
+    title: "AscoNRPS v1.0: An Integrated Phylogenomic Database of Nonribosomal Peptide Synthetases in Ascomycota"
+    authors:
+      - family-names: Chattopadhyay
+        given-names: Pritam
+    version: "1.0"
+    year: 2026
+    doi: "10.5281/zenodo.25678462"
+    url: "https://zenodo.org/records/25678462"
