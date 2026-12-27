@@ -36,7 +36,7 @@ def render_phylogenetic_explorer():
     st.header("Phylogenetic explorer")
 
     st.caption(
-        "Internal development release · "
+        "Public scientific release · "
         "Read-only computational evidence"
     )
 
@@ -255,7 +255,7 @@ def render_phylogenetic_explorer():
     st.caption(
         "Computational placement hypotheses; "
         "no final evolutionary label approval. "
-        "Public redistribution approval pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )
 
 

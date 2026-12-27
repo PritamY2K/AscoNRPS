@@ -473,6 +473,9 @@ def build_query_exports(
         "reference_tree": tree_id,
         "source_database_SHA256": DATABASE_HASHES,
         "public_redistribution_approved": False,
+        'public_source_dataset_status': 'PUBLISHED',
+        'public_source_dataset_doi': '10.5281/zenodo.25678462',
+        'redistribution_notice': 'Eligible original scientific data are released under CC BY 4.0. Third-party rights, source licenses and attribution requirements remain applicable. The legacy redistribution Boolean is not a determination of public dataset accessibility.',
         "final_evolutionary_label_approved": False,
         "annotation_status": "PROVISIONAL",
         "export_scope":

@@ -1101,9 +1101,9 @@ def render_integrated_evidence_explorer():
     st.divider()
 
     st.caption(
-        "Internal development release. "
+        "Public scientific release. "
         "Read-only computational evidence. "
         "No new functional or evolutionary labels "
         "are approved by this interface. "
-        "Public redistribution approval pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )

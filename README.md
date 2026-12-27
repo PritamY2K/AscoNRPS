@@ -1,5 +1,23 @@
 # AscoNRPS v1.0
 
+## Software maintenance release v1.0.1
+
+The software maintenance release updates public release
+statements and scope-specific redistribution metadata.
+
+The underlying AscoNRPS scientific dataset remains version
+1.0, archived at:
+
+https://doi.org/10.5281/zenodo.25678462
+
+Representative scientific sequence exports, tabular evidence,
+phylogenetic placement records and reference trees were
+verified against the original release.
+
+Computational evidence and scientific interpretation
+limitations remain unchanged.
+
+
 An integrated computational database and interactive
 research platform for nonribosomal peptide synthetases
 in Ascomycota.

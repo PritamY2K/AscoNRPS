@@ -626,6 +626,6 @@ def render_scientific_downloads(
         "Research-use computational evidence. "
         "No new biological function or final evolutionary "
         "classification is approved by these exports. "
-        "Public redistribution approval remains pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
 
     )

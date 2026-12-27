@@ -170,6 +170,9 @@ def finalize_exports(
     metadata["new_evolutionary_labels_approved"] = 0
 
     metadata["public_redistribution_approved"] = False
+    metadata['public_source_dataset_status'] = 'PUBLISHED'
+    metadata['public_source_dataset_doi'] = '10.5281/zenodo.25678462'
+    metadata['redistribution_notice'] = 'Eligible original scientific data are released under CC BY 4.0. Third-party rights, source licenses and attribution requirements remain applicable. The legacy redistribution Boolean is not a determination of public dataset accessibility.'
 
     metadata["file_checksums"] = {
 

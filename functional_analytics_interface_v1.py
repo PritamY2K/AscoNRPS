@@ -767,9 +767,9 @@ def render_functional_analytics():
     st.divider()
 
     st.caption(
-        "AscoNRPS v1.0 · Internal development release · "
+        "AscoNRPS v1.0 · Public scientific release · "
         "Provisional computational evidence · "
         "No new functional labels assigned · "
-        "Public redistribution approval pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )
 

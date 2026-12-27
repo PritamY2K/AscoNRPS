@@ -252,7 +252,10 @@ def prepare_downloads(
             scientific_meta["displayed_placements"],
         "complete_primary_evidence_preserved": True,
         "source_databases_modified": False,
-        "public_redistribution_approved": False
+        "public_redistribution_approved": False,
+        'public_source_dataset_status': 'PUBLISHED',
+        'public_source_dataset_doi': '10.5281/zenodo.25678462',
+        'redistribution_notice': 'Eligible original scientific data are released under CC BY 4.0. Third-party rights, source licenses and attribution requirements remain applicable. The legacy redistribution Boolean is not a determination of public dataset accessibility.',
     }
 
     require(
@@ -481,7 +484,7 @@ def render_scientific_downloads(
                 st.caption(name)
 
     st.caption(
-        "Internal development release. "
+        "Public scientific release. "
         "Computational evidence only. "
-        "Public redistribution approval pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )

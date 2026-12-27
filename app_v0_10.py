@@ -159,7 +159,7 @@ h2, h3 {
 """)
 
 st.caption(
-    "Internal development release · "
+    "Public scientific release · "
     "Read-only computational evidence database"
 )
 
@@ -276,9 +276,9 @@ if research_section == "Functional evidence explorer":
 
     st.caption(
 
-        "Internal development release. "
+        "Public scientific release. "
         "Functional evidence remains provisional. "
-        "Public redistribution approval pending."
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
 
     )
 
@@ -318,8 +318,8 @@ if research_section == "Evolutionary evidence explorer":
     render_evolutionary_explorer(query)
 
     st.caption(
-        "Internal development release. "
-        "Public redistribution approval pending."
+        "Public scientific release. "
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )
 
     st.stop()
@@ -336,8 +336,8 @@ if research_section == "A-domain explorer":
     )
 
     st.caption(
-        "Internal development release. "
-        "Public redistribution approval pending."
+        "Public scientific release. "
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
     )
 
     st.stop()
@@ -776,6 +776,6 @@ st.caption(
 )
 
 st.caption(
-    "Internal development release. "
-    "Public redistribution approval pending."
+    "Public scientific release. "
+    "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution."
 )

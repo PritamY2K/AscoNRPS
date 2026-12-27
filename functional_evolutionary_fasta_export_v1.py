@@ -531,6 +531,9 @@ def build_fasta_exports(
         "new_evolutionary_labels_approved": 0,
 
         "public_redistribution_approved": False,
+        'public_source_dataset_status': 'PUBLISHED',
+        'public_source_dataset_doi': '10.5281/zenodo.25678462',
+        'redistribution_notice': 'Eligible original scientific data are released under CC BY 4.0. Third-party rights, source licenses and attribution requirements remain applicable. The legacy redistribution Boolean is not a determination of public dataset accessibility.',
 
         "scientific_status": (
             "Provisional computational evidence; "

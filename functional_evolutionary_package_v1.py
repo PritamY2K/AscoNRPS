@@ -444,7 +444,7 @@ def build_scientific_package(
         "SF00 denotes unresolved classification.\n"
         "Missing phylogenetic evidence must not "
         "be interpreted as zero placement weight.\n\n"
-        "Public redistribution approval pending.\n"
+        "Scientific dataset published at https://doi.org/10.5281/zenodo.25678462. Reuse is subject to applicable licenses and attribution.\n"
     ).encode("utf-8")
 
     require(
@@ -508,6 +508,9 @@ def build_scientific_package(
         "new_evolutionary_labels_approved": 0,
 
         "public_redistribution_approved": False,
+        'public_source_dataset_status': 'PUBLISHED',
+        'public_source_dataset_doi': '10.5281/zenodo.25678462',
+        'redistribution_notice': 'Eligible original scientific data are released under CC BY 4.0. Third-party rights, source licenses and attribution requirements remain applicable. The legacy redistribution Boolean is not a determination of public dataset accessibility.',
 
         "files": {
 
